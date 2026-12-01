@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "qihuang",
+  "version": "0.1.0",
+  "description": "面向中医药与中西医结合临床研发的六技能工作流（衍生自研途 yantu v1.0.0）：证据检索、试验调研、研发判断、数据核查、工作沟通与正式写作；新增中医临床写作术语参考。",
+  "author": {
+    "name": "刘润宇"
+  },
+  "license": "LicenseRef-Yantu-Internal-Use-1.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "岐黄",
+        "shortDescription": "中医药临床研发六技能（衍生自研途）",
+        "longDescription": "面向中医药与中西医结合临床研发场景，提供证据检索、试验调研、研发判断、数据核查、沟通和写作六个技能；新增中医临床写作术语参考。基于研途 yantu v1.0.0 衍生开发，经原作者授权发布。",
+        "developerName": "刘润宇",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "帮我梳理一个药物临床研发问题的证据、判断和下一步。",
+          "用 Scout 调研指定药物的开发路径，先明确范围和可用数据来源。"
+        ]
+      }
+    }
+  }
+}
