@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Yantu public ClinicalTrials reader. Standard library; official HTTPS only."""
+"""Qihuang public ClinicalTrials reader. Standard library; official HTTPS only."""
 import argparse
 import csv
 import hashlib
@@ -58,7 +58,7 @@ class Client:
             data = None
             try:
                 req = urllib.request.Request(url, headers={
-                    "Accept": "application/json", "User-Agent": "YantuClinicalTrialsReader/" + VERSION})
+                    "Accept": "application/json", "User-Agent": "QihuangClinicalTrialsReader/" + VERSION})
                 with self.opener.open(req, timeout=self.timeout) as response:
                     event["http_status"] = response.status
                     event["content_type"] = response.headers.get("Content-Type")

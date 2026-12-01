@@ -2,17 +2,17 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "qihuang",
   "version": "0.1.0",
-  "description": "面向中医药与中西医结合临床研发的六技能工作流（衍生自研途 yantu v1.0.0）：证据检索、试验调研、研发判断、数据核查、工作沟通与正式写作；新增中医临床写作术语参考。",
+  "description": "面向中医药与中西医结合临床研发的六技能工作流：证据检索、试验调研、研发判断、数据核查、工作沟通与正式写作；含中医临床写作术语参考。",
   "author": {
     "name": "刘润宇"
   },
-  "license": "LicenseRef-Yantu-Internal-Use-1.0",
+  "license": "MIT",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "岐黄",
-        "shortDescription": "中医药临床研发六技能（衍生自研途）",
-        "longDescription": "面向中医药与中西医结合临床研发场景，提供证据检索、试验调研、研发判断、数据核查、沟通和写作六个技能；新增中医临床写作术语参考。基于研途 yantu v1.0.0 衍生开发，经原作者授权发布。",
+        "shortDescription": "中医药临床研发六技能",
+        "longDescription": "面向中医药与中西医结合临床研发场景，提供证据检索、试验调研、研发判断、数据核查、沟通和写作六个技能；含中医临床写作术语参考。",
         "developerName": "刘润宇",
         "category": "Productivity",
         "capabilities": [
